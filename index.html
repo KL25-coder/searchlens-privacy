@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SearchLens Privacy Policy</title>
+  <style>
+    :root{--ink:#162028;--muted:#5e6c76;--line:#dce3e7;--green:#07855d;--wash:#f4f7f6}
+    *{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.65 Inter,Arial,sans-serif}
+    main{max-width:820px;margin:48px auto;padding:54px 64px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 60px rgba(20,35,30,.08)}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--green);font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .mark{display:grid;width:34px;height:34px;place-items:center;border-radius:9px;background:#50e3a4;color:#07110d;font-size:19px;font-weight:900}
+    h1{margin:30px 0 4px;font-size:40px;line-height:1.15}h2{margin:34px 0 8px;font-size:21px}p,li{color:#394750}.updated{color:var(--muted);font-size:13px}
+    .summary{margin:28px 0;padding:18px 20px;border-left:4px solid #50e3a4;background:#f0faf6}
+    code{padding:2px 5px;border-radius:4px;background:#eef2f3;font-size:13px}a{color:var(--green)}
+    footer{margin-top:42px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+    @media(max-width:700px){main{margin:0;padding:30px 22px;border:0;border-radius:0}h1{font-size:32px}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="mark">S</span> SearchLens</div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Effective: July 24, 2026 · Last updated: July 24, 2026</p>
+
+  <div class="summary"><strong>Short version:</strong> SearchLens reads the active page only after you request an audit. Processing happens locally in Chrome. The developer does not receive, sell, or share your page data, audit results, or settings.</div>
+
+  <h2>1. Who operates SearchLens</h2>
+  <p>SearchLens is provided by <strong>KL25-coder</strong> (“we,” “us,” or “the developer”). Questions about this policy can be submitted through the <a href="https://github.com/KL25-coder/searchlens-privacy/issues">SearchLens privacy-support page</a>.</p>
+
+  <h2>2. The extension’s single purpose</h2>
+  <p>SearchLens performs an on-demand audit of the user’s active page for search engine optimization (SEO), generative engine optimization (GEO), and AI answer readiness (AIO). It provides scores, findings, recommendations, code examples, and an optional standalone HTML report.</p>
+
+  <h2>3. Information handled</h2>
+  <p>After you click <strong>Analyze current page</strong>, SearchLens handles:</p>
+  <ul>
+    <li><strong>Web browsing activity:</strong> the URL of the active page you selected for analysis.</li>
+    <li><strong>Website content and resources:</strong> rendered metadata and page signals such as the title, description, robots directive, canonical URL, headings, word count, link counts, image alternative-text status, structured-data types, authorship and date signals, citations, semantic elements, lists, tables, and accessibility signals.</li>
+    <li><strong>Extension preferences:</strong> audit display settings such as whether to apply strict title-length guidance and show passed checks.</li>
+  </ul>
+  <p>SearchLens does not intentionally collect account credentials, authentication cookies, form values, personal communications, financial information, health information, or precise location.</p>
+
+  <h2>4. How information is used</h2>
+  <p>The information is used only to produce the audit requested by the user, display and filter its findings, create recommendations and code examples, and generate an HTML report when the user chooses to export one.</p>
+
+  <h2>5. Local processing, storage, and retention</h2>
+  <ul>
+    <li>Page analysis and scoring occur locally in the browser.</li>
+    <li>The latest audit is stored in <code>chrome.storage.session</code> so the popup can be reopened during the current browser session. The popup ignores an audit after 15 minutes, and Chrome clears session storage when the browser session ends.</li>
+    <li>Preferences are stored in <code>chrome.storage.local</code> until you clear the extension’s data or remove the extension.</li>
+    <li>An exported HTML report is saved only to the location you choose. It remains under your control and must be deleted by you when no longer wanted.</li>
+  </ul>
+
+  <h2>6. Transmission, sharing, and sale</h2>
+  <p>SearchLens does not transmit page URLs, website content, audit results, or settings to the developer or third parties. We do not sell user data. We do not use user data for advertising, profiling, creditworthiness, lending, analytics, or purposes unrelated to the extension’s single purpose. No human at the developer can access the locally processed information.</p>
+
+  <h2>7. Permissions</h2>
+  <ul>
+    <li><code>activeTab</code> permits access only to the active page on which you invoke SearchLens.</li>
+    <li><code>scripting</code> runs the bundled page-signal collector after you request an audit.</li>
+    <li><code>storage</code> retains local preferences and the latest browser-session audit as described above.</li>
+  </ul>
+  <p>SearchLens does not request persistent host access, browsing-history permission, or access to all tabs.</p>
+
+  <h2>8. Security and remote code</h2>
+  <p>All executable code is packaged with the extension. SearchLens does not load remote JavaScript, use a backend service, or include advertising or analytics SDKs. Because audit data is not transmitted by the extension, no developer-controlled server stores it.</p>
+
+  <h2>9. Your choices and deletion</h2>
+  <p>You control when an audit runs. You can end temporary retention by restarting Chrome, clear extension storage through Chrome’s extension/site-data controls, remove the extension, and delete any reports you exported.</p>
+
+  <h2>10. Children</h2>
+  <p>SearchLens is a general technical tool and is not directed to children. It does not knowingly collect information from children.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>If SearchLens’s data practices change, this policy and the Chrome Web Store disclosures will be updated before the changed practices are introduced. Material changes will be disclosed as required by applicable policy or law.</p>
+
+  <h2>12. Chrome Web Store Limited Use disclosure</h2>
+  <p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+  <h2>13. Contact</h2>
+  <p>Publisher: <strong>KL25-coder</strong><br>Support and privacy inquiries: <a href="https://github.com/KL25-coder/searchlens-privacy/issues">GitHub Issues</a></p>
+
+  <footer>This policy applies to SearchLens version 1.0.1 and later versions unless a newer policy is posted.</footer>
+</main>
+</body>
+</html>
